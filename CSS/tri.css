@@ -1,0 +1,4 @@
+#dubai { background-image: url(''); padding: 55px 0; }
+#queenstown { background-image: url(''); padding: 55px 0; }
+#zambezi { background-image: url(''); padding: 55px 0; }
+.travel-card img { height: 200px; object-fit: cover; }

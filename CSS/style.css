@@ -30,6 +30,8 @@ h1, h2 {
     overflow: hidden;
     /* Sombra ao redor da janela */
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 600px;
+    right: 30px
 }
   
   
@@ -177,5 +179,8 @@ h1, h2 {
     box-shadow: none;
 }
 
-
-
+#foto { 
+  background-image: url('../img/1/fundo feed.jfif');
+  padding: 50px 0;
+  width: 1264.5px;
+}
