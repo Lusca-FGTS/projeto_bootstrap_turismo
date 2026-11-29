@@ -184,3 +184,123 @@ h1, h2 {
   padding: 50px 0;
   width: 1264.5px;
 }
+
+/* Abas */
+.nav-tabs {
+    flex-wrap: wrap;
+}
+
+/* Conteúdo das abas */
+.tab-content {
+    padding: 15px;
+    width: 100%;
+}
+
+/* Responsividade para celular */
+@media (max-width: 576px) {
+
+    .nav-tabs .nav-item {
+        flex: 1 1 50%;
+    }
+
+    .nav-tabs .nav-link {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 5px;
+    }
+
+    .tab-content p {
+        font-size: 14px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+}
+
+
+
+/* RESPONSIVIDADE DOS MODAIS */
+
+/* Tablets e celulares */
+@media (max-width: 767.98px) {
+
+    /* Caixa principal do modal */
+    .modal-content {
+        width: 100%;
+        right: auto;
+        border-radius: 15px;
+    }
+
+    /* Área externa do modal */
+    .modal-dialog {
+        max-width: calc(100% - 20px);
+        margin: 10px auto;
+    }
+
+    /* Cabeçalho */
+    .modal-header {
+        padding: 15px;
+    }
+
+    .modal-title {
+        font-size: 1.2rem;
+    }
+
+    /* Corpo do modal */
+    .modal-body {
+        padding: 15px;
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    /* Imagens */
+    .modal-body img {
+        width: calc(50% - 5px) !important;
+        max-width: 100%;
+        height: 120px !important;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+
+    /* Abas */
+    .modal-body .nav-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .modal-body .nav-tabs .nav-item {
+        flex: 1 1 50%;
+    }
+
+    .modal-body .nav-tabs .nav-link {
+        width: 100%;
+        padding: 10px 5px;
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /* Textos das abas */
+    .modal-body .tab-content {
+        width: 100%;
+        padding: 15px 5px;
+    }
+
+    .modal-body .tab-content p {
+        font-size: 14px;
+        line-height: 1.6;
+        text-align: justify;
+        overflow-wrap: break-word;
+    }
+
+    /* Rodapé */
+    .modal-footer {
+        padding: 12px 15px;
+    }
+
+    .modal-footer .btn {
+        width: 100%;
+    }
+
+}

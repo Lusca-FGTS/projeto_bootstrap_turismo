@@ -1,4 +1,29 @@
-#dubai { background-image: url(''); padding: 55px 0; }
-#queenstown { background-image: url(''); padding: 55px 0; }
-#zambezi { background-image: url(''); padding: 55px 0; }
-.travel-card img { height: 200px; object-fit: cover; }
+#dubai { 
+    background-image: url('../img/1/dfeed.jpg');
+    padding: 55px 0;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#queenstown { 
+    background-image: url('../img/1/qfeed.jpg');
+    padding: 55px 0;
+    color: white;
+    background-repeat: no-repeat;
+}
+
+#zambezi { 
+    background-image: url('../img/1/zfeed.jfif');
+    background-size: cover;
+    background-position: center;
+    padding: 55px 0; 
+    color: white; 
+    background-repeat: no-repeat;
+}
+
+.travel-card img { 
+    height: 200px; 
+    object-fit: cover; 
+}
