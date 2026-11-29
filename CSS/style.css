@@ -179,11 +179,18 @@ h1, h2 {
     box-shadow: none;
 }
 
-#foto { 
-  background-image: url('../img/1/fundo feed.jfif');
-  padding: 50px 0;
-  width: 1264.5px;
+
+#foto {
+    background-image: url('../img/1/fundo feed.jfif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
 }
+
 
 /* Abas */
 .nav-tabs {
@@ -303,4 +310,45 @@ h1, h2 {
         width: 100%;
     }
 
+}
+
+
+
+/* Responsividade dos formulários */
+
+@media (max-width: 576px) {
+
+    #foto {
+        padding: 25px 0;
+    }
+
+    #foto .container {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    #foto section {
+        padding: 20px !important;
+        width: 100%;
+    }
+
+    #foto h2 {
+        font-size: 1.4rem;
+    }
+
+    #foto p {
+        font-size: 14px;
+    }
+
+    #foto .form-control,
+    #foto .form-select {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    #foto button {
+        width: 100%;
+    }
 }
